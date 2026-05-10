@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "590913817196",
+    "firebase_url": "https://lab4-danial-default-rtdb.firebaseio.com",
+    "project_id": "lab4-danial",
+    "storage_bucket": "lab4-danial.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590913817196:android:dc76f018b648ac5c9ea649",
+        "android_client_info": {
+          "package_name": "com.example.lab4_danial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXP8UNA1Mg3bBTXzYK0CSCnI0FA_Dtl_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
